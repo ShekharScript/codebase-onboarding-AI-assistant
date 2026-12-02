@@ -1,6 +1,6 @@
 # Codebase Onboarding Assistant
 
-**🚀 Live demo: <https://codebase-onboarding-assistant.vercel.app>**
+**🚀 Live demo: <https://www.codewalk.xyz/>**
 
 > Paste a public GitHub repo URL. The app clones it, splits the code into
 > AST-aware chunks, embeds them, and lets you chat with the codebase. Every
